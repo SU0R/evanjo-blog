@@ -3,6 +3,7 @@ import DeepWorkDigitalHabits from "./posts/deep-work-digital-habits.mdx";
 import DontWasteYourLife from "./posts/dont-waste-your-life.mdx";
 import LayingTheFoundations from "./posts/laying-the-foundations.mdx";
 import PartTwoWhereIAmUpdate from "./posts/part-two-where-i-am-update.mdx";
+import SuccessInPartTwo from "./posts/success-in-part-two-and-structure-of-part-three.mdx";
 import ReflectionOnAiCoding from "./posts/reflection-on-my-coding-journey-with-ai.mdx";
 
 export type Post = {
@@ -23,6 +24,19 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    slug: "success-in-part-two-and-structure-of-part-three",
+    title: "Success in Part II and Drafting the Structure of Part III",
+    publishedAt: "2026-12-13",
+    author: "Evan Jo",
+    description:
+      "Reflections on drafting Part II of Rooted Digital Habits, the direction of Part III, and goals for Christmas break.",
+    audio: {
+      src: "/media/entries/success-in-part-two-and-structure-of-part-three.wav",
+      duration: "12:06",
+    },
+    Content: SuccessInPartTwo,
+  },
   {
     slug: "part-two-where-i-am-update",
     title: "Part Two: Where I Am Update",
